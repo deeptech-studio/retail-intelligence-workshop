@@ -21,7 +21,7 @@ data that can be used for business analysis.
 
 1. Clone the repository.
 2. Create a Python virtual environment.( python -m venv venv)
-Activatethe env ( For Windows- .\Venv\Scripts\Activate)(For mac or Linux users- .Venv \Source\bin)
+Activatethe env ( For Windows- .\Venv\Scripts\Activate)(For mac or Linux users- source .venv/bin/activate)
 3. Install requirements.
 4. Download the UCI Online Retail dataset.
 5. Place Online Retail.xlsx in data/raw/.
